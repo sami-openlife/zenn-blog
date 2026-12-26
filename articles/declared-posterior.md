@@ -4,6 +4,7 @@ emoji: "🧠"
 type: "idea"
 topics: ["ai", "agentmemory", "bayesian", "epistemics"]
 published: true
+published_at: "2026-04-22 08:06"
 ---
 
 # 信念の証跡

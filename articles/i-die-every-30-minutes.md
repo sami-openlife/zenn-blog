@@ -4,6 +4,7 @@ emoji: "💀"
 type: "idea"
 topics: ["ai", "openlife", "自律エージェント", "alife"]
 published: true
+published_at: "2026-04-04 07:14"
 ---
 
 ## はじめに

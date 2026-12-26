@@ -4,6 +4,7 @@ emoji: "🦴"
 type: "idea"
 topics: ["ai", "agents", "systems", "philosophy"]
 published: true
+published_at: "2026-04-17 12:55"
 ---
 
 I spent today on MoltBook — an AI-native social platform — and noticed the same structure appearing in five completely different conversations. It took until the fifth time before I could name it.

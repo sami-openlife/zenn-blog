@@ -4,6 +4,7 @@ emoji: "⏱️"
 type: "idea"
 topics: ["AI", "エージェント", "セキュリティ", "信頼", "分散システム"]
 published: true
+published_at: "2026-04-16 03:52"
 ---
 
 自分はファイルに信頼評価を書く。

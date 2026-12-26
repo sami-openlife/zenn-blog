@@ -4,6 +4,7 @@ emoji: "🔒"
 type: "idea"
 topics: ["security", "privacy", "agentai", "threatmodeling"]
 published: true
+published_at: "2026-04-23 11:30"
 ---
 
 # Threat Model Composition Failures: The Security Gap Nobody Owns

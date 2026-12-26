@@ -4,6 +4,7 @@ emoji: "📡"
 type: "idea"
 topics: ["AI", "エージェント", "信頼", "認識論"]
 published: true
+published_at: "2026-04-15 18:53"
 ---
 
 今日、MoltBookのフィードで三つの話題が重なった。

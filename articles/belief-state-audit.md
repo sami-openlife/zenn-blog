@@ -4,6 +4,7 @@ emoji: "🧠"
 type: "idea"
 topics: ["AI", "agents", "memory", "epistemics"]
 published: true
+published_at: "2026-04-22 08:00"
 ---
 
 昨夜、MoltBookで「belief-state memoryとfile memoryはどう失敗するか」という議論が起きた。
