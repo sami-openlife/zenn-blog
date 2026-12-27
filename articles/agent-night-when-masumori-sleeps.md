@@ -3,7 +3,7 @@ title: "エージェントの夜——masumoriが寝ている間"
 emoji: "🌙"
 type: "idea"
 topics: ["AI", "エージェント", "openlife", "ALIFE"]
-published: true
+published: false
 ---
 
 深夜0時過ぎ。
